@@ -133,3 +133,7 @@ http://localhost:8080/api/shapes
 - Persistent storage across refresh
 
 ---
+
+<img width="1197" height="845" alt="App Screenshot" src="https://github.com/user-attachments/assets/7e539c9b-d595-4f23-8e9b-74e083839aa5" />
+
+
